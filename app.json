@@ -1,4 +1,8 @@
 {
-  "name": "DNA",
-  "displayName": "DNA"
+  "expo": {
+    "name": "DNA",
+    "slug": "dna",
+    "version": "1.0.0",
+    "orientation": "portrait"
+  }
 }
